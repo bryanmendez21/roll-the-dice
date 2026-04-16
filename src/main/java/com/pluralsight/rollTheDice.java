@@ -13,11 +13,12 @@ public class rollTheDice {
         int amountRoll6 = 0;
         int amountRoll7 = 0;
 
-        for (int i = 0; i < 100; i+=1){
+        for (int i = 1; i < 101; i+=1){
 
             roll1 = dice.roll();
             roll2 = dice.roll();
             int sum = roll1 + roll2;
+            System.out.printf("roll %d: %d - %d Sum: %d\n",i,roll1,roll2,sum);
 
 
             if (sum == 2){
