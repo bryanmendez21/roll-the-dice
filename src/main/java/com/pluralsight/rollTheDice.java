@@ -19,9 +19,22 @@ public class rollTheDice {
             roll2 = dice.roll();
             int sum = roll1 + roll2;
 
-            System.out.println(sum);
+
+            if (sum == 2){
+                amountRoll2 += 1;
+            }else if (sum == 4){
+                amountRoll4 += 1;
+            }else if (sum == 6){
+                amountRoll6 += 1;
+            }else if (sum == 7){
+                amountRoll7 +=1;
+            }
 
         }
+        System.out.println("amount of 2 rolled: " + amountRoll2);
+        System.out.println("amount of 4 rolled: " + amountRoll4);
+        System.out.println("amount of 6 rolled: " + amountRoll6);
+        System.out.println("amount of 7 rolled: " + amountRoll7);
 
 
 
